@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Mother's Day 💐</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NOISE TEXTURE OVERLAY ── -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ── CONFETTI CANVAS ── -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- ── AMBIENT PETALS ── -->
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <!-- ── AMBIENT BALLOONS ── -->
+  <div class="balloon-layer" id="balloonLayer" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════
+       HERO
+  ══════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orb hero-bg-orb--top" aria-hidden="true"></div>
+    <div class="hero-bg-orb hero-bg-orb--bottom" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <p class="hero-eyebrow">A message from the heart, just for you</p>
+
+      <h1 class="hero-title">
+        <span class="hero-title__line">Happy</span>
+        <em class="hero-title__em">Mother's Day</em>
+      </h1>
+
+      <p class="hero-sub">
+        Today we celebrate the woman who made everything beautiful —<br>you, Mom.
+      </p>
+
+      <div class="hero-badge" aria-hidden="true">
+        <span class="hero-badge__ring"></span>
+        <span class="hero-badge__ring hero-badge__ring--2"></span>
+        <span class="hero-badge__text">💐</span>
+      </div>
+    </div>
+
+    <span class="scroll-hint" aria-hidden="true">scroll to discover</span>
+  </section>
+
+  <!-- ── ORNATE DIVIDER ── -->
+  <div class="ornate-divider" aria-hidden="true">
+    <span class="ornate-divider__line"></span>
+    <span class="ornate-divider__symbol">✿ ✦ ✿ ✦ ✿</span>
+    <span class="ornate-divider__line"></span>
+  </div>
+
+  <!-- ══════════════════════════════
+       REVEAL PHRASES
+  ══════════════════════════════ -->
+  <section class="reveal-section" aria-labelledby="reveal-heading">
+    <h2 class="section-title reveal-on-scroll" id="reveal-heading">Click to reveal a memory</h2>
+    <p class="section-hint reveal-on-scroll">Every phrase hides something special — tap to discover it</p>
+
+    <div class="phrase-grid">
+
+      <!-- Card 1 -->
+      <article class="phrase-card" id="card1" role="button" tabindex="0"
+               aria-label="Reveal memory card: The love you and Dad have shown us is the blueprint for everything good"
+               data-effect="confetti">
+        <div class="phrase-front">
+          <span class="phrase-icon" aria-hidden="true">🌸</span>
+          <span class="phrase-text">"The love you and Dad have shown us is the blueprint for everything good..."</span>
+          <span class="phrase-cta">Tap to reveal</span>
+        </div>
+        <div class="image-reveal">
+          <div class="reveal-img-wrapper">
+            <img src="4.jpg" alt="Mom and Dad">
+          </div>
+          <p class="reveal-caption">My favourite people, together 🌷</p>
+          <button class="reveal-close" data-card="card1">tap to close</button>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="phrase-card" id="card2" role="button" tabindex="0"
+               aria-label="Reveal memory card: That smile of yours could light up any room, any day"
+               data-effect="hearts">
+        <div class="phrase-front">
+          <span class="phrase-icon" aria-hidden="true">💛</span>
+          <span class="phrase-text">"That smile of yours could light up any room, any day..."</span>
+          <span class="phrase-cta">Tap to reveal</span>
+        </div>
+        <div class="image-reveal">
+          <div class="reveal-img-wrapper">
+            <img src="no.3.jpg" alt="Mom glowing smile">
+          </div>
+          <p class="reveal-caption">Pure joy, no filter needed 🌟</p>
+          <button class="reveal-close" data-card="card2">tap to close</button>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="phrase-card" id="card3" role="button" tabindex="0"
+               aria-label="Reveal memory card: Every celebration feels complete only when I am next to you"
+               data-effect="balloons">
+        <div class="phrase-front">
+          <span class="phrase-icon" aria-hidden="true">🌹</span>
+          <span class="phrase-text">"Every celebration feels complete only when I'm next to you..."</span>
+          <span class="phrase-cta">Tap to reveal</span>
+        </div>
+        <div class="image-reveal">
+          <div class="reveal-img-wrapper">
+            <img src="6.jpg" alt="Festive hug">
+          </div>
+          <p class="reveal-caption">Us at our best 🎉</p>
+          <button class="reveal-close" data-card="card3">tap to close</button>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="phrase-card" id="card4" role="button" tabindex="0"
+               aria-label="Reveal memory card: You never let life get too serious — thank you for the laughter"
+               data-effect="confetti">
+        <div class="phrase-front">
+          <span class="phrase-icon" aria-hidden="true">✨</span>
+          <span class="phrase-text">"You never let life get too serious — thank you for the laughter..."</span>
+          <span class="phrase-cta">Tap to reveal</span>
+        </div>
+        <div class="image-reveal">
+          <div class="reveal-img-wrapper">
+            <img src="14.jpg" alt="Mom wearing crown">
+          </div>
+          <p class="reveal-caption">Queen energy, always 👑</p>
+          <button class="reveal-close" data-card="card4">tap to close</button>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="phrase-card" id="card5" role="button" tabindex="0"
+               aria-label="Reveal memory card: You are the funniest person I know and I would not change a thing"
+               data-effect="hearts">
+        <div class="phrase-front">
+          <span class="phrase-icon" aria-hidden="true">🦋</span>
+          <span class="phrase-text">"You're the funniest person I know and I wouldn't change a thing..."</span>
+          <span class="phrase-cta">Tap to reveal</span>
+        </div>
+        <div class="image-reveal">
+          <div class="reveal-img-wrapper">
+            <img src="10.jpg" alt="Mom with pug mask">
+          </div>
+          <p class="reveal-caption">Iconic. Legendary. You. 😂</p>
+          <button class="reveal-close" data-card="card5">tap to close</button>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="phrase-card" id="card6" role="button" tabindex="0"
+               aria-label="Reveal memory card: Even your most dramatic moments are my favourite memories"
+               data-effect="balloons">
+        <div class="phrase-front">
+          <span class="phrase-icon" aria-hidden="true">🎶</span>
+          <span class="phrase-text">"Even your most dramatic moments are my favourite memories..."</span>
+          <span class="phrase-cta">Tap to reveal</span>
+        </div>
+        <div class="image-reveal">
+          <div class="reveal-img-wrapper">
+            <img src="no.2.jpg" alt="Mom dramatic restaurant look">
+          </div>
+          <p class="reveal-caption">The most expressive human alive 😄</p>
+          <button class="reveal-close" data-card="card6">tap to close</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── ORNATE DIVIDER ── -->
+  <div class="ornate-divider" aria-hidden="true">
+    <span class="ornate-divider__line"></span>
+    <span class="ornate-divider__symbol">♡ ♡ ♡</span>
+    <span class="ornate-divider__line"></span>
+  </div>
+
+  <!-- ══════════════════════════════
+       LOVE LETTER
+  ══════════════════════════════ -->
+  <section class="letter-section reveal-on-scroll" aria-labelledby="letter-heading">
+    <h2 class="section-title" id="letter-heading">A letter for you</h2>
+    <div class="letter-card">
+      <div class="letter-card__watermark" aria-hidden="true">❝</div>
+      <div class="letter-card__content">
+        <p>There is no word big enough to hold everything you mean to me. You have been my first friend, my loudest cheerleader, my softest landing when the world felt hard.</p>
+        <p>Every good thing in me started with you — your patience, your laughter, your incredible strength. I carry you with me everywhere I go.</p>
+        <p>On this day, and every day, I want you to know: I am the luckiest person alive to call you mine.</p>
+        <span class="letter-sig">With all my love ♡</span>
+      </div>
+      <div class="letter-card__petal letter-card__petal--1" aria-hidden="true">🌸</div>
+      <div class="letter-card__petal letter-card__petal--2" aria-hidden="true">🌺</div>
+      <div class="letter-card__petal letter-card__petal--3" aria-hidden="true">🌷</div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       HEARTS BURST
+  ══════════════════════════════ -->
+  <section class="hearts-section reveal-on-scroll" aria-labelledby="hearts-heading">
+    <div class="hearts-section__inner">
+      <div class="hearts-section__decoration" aria-hidden="true">♡</div>
+      <h2 class="section-title" id="hearts-heading">Send some love</h2>
+      <p class="section-hint">Feel the love — tap the button!</p>
+      <button class="hearts-btn" id="heartsBtn">
+        <span class="hearts-btn__icon" aria-hidden="true">♡</span>
+        Send a heart shower
+      </button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       SCROLLING GALLERY
+  ══════════════════════════════ -->
+  <section class="gallery-strip reveal-on-scroll" aria-labelledby="gallery-heading">
+    <h2 class="section-title gallery-strip__title" id="gallery-heading">Moments I treasure</h2>
+    <div class="gallery-track" id="galleryTrack" aria-label="Photo gallery">
+      <!-- Original items -->
+      <div class="gallery-item"><img src="10.jpg" alt="Memory 1"></div>
+      <div class="gallery-item"><img src="no.2.jpg" alt="Memory 2"></div>
+      <div class="gallery-item"><img src="no.3.jpg" alt="Memory 3"></div>
+      <div class="gallery-item"><img src="4.jpg" alt="Memory 4"></div>
+      <div class="gallery-item"><img src="14.jpg" alt="Memory 14"></div>
+      <div class="gallery-item"><img src="6.jpg" alt="Memory 6"></div>
+      <!-- Duplicates for seamless loop -->
+      <div class="gallery-item" aria-hidden="true"><img src="10.jpg" alt=""></div>
+      <div class="gallery-item" aria-hidden="true"><img src="no.2.jpg" alt=""></div>
+      <div class="gallery-item" aria-hidden="true"><img src="no.3.jpg" alt=""></div>
+      <div class="gallery-item" aria-hidden="true"><img src="4.jpg" alt=""></div>
+      <div class="gallery-item" aria-hidden="true"><img src="5.jpg" alt=""></div>
+      <div class="gallery-item" aria-hidden="true"><img src="6.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FINAL
+  ══════════════════════════════ -->
+  <section class="final-section reveal-on-scroll" aria-labelledby="final-heading">
+    <div class="final-section__petals" aria-hidden="true">
+      <span>🌸</span><span>🌺</span><span>🌷</span><span>💐</span><span>🌸</span>
+    </div>
+    <h2 class="final-title" id="final-heading">Happy Mother's Day!</h2>
+    <p class="final-sub">The world is more beautiful because you are in it.<br>Thank you for everything, always.</p>
+    <div class="final-hearts" aria-hidden="true">♡ ♡ ♡</div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
